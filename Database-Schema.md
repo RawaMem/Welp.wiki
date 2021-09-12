@@ -1,0 +1,1 @@
+![database schema](https://github.com/jdrichardsappacad/mod-5-extra-resources/blob/main/assets/dbschemas/yelp.jpg?raw=true)
