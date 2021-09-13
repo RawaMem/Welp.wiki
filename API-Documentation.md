@@ -10,7 +10,7 @@ Edit a review.
 * `POST /businesses/:businessId/reviews/:reviewId/delete`
 Delete a review.
 
-## `Businesses`
+## `Ratings`
 Can add, edit, or delete your own rating of a business
 * `POST /businesses/:businessId/ratings`
 Add a rating.
